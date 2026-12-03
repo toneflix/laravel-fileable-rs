@@ -150,7 +150,7 @@ The tests fake the disks with `laravel::storage::fake`.
 
 ## Releasing
 
-Pushing a `v*` tag that matches the `Cargo.toml` version runs the tests and publishes the crate to crates.io with the `CARGO_REGISTRY_TOKEN` repository secret.
+Publishing a GitHub release whose tag is a version, such as `v1.0.0` or `1.0.0`, sets that version in `Cargo.toml`, commits it to the default branch, runs the tests and publishes the crate to crates.io with the `CARGO_REGISTRY_TOKEN` repository secret.
 
 ## License
 
