@@ -6,7 +6,6 @@ rust-version = "1.99"
 description = "A Laravel Rust package that saves, serves and resizes the files of your models."
 license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/toneflix/laravel-fileable-rs"
 repository = "https://github.com/toneflix/laravel-fileable-rs"
 keywords = ["laravel", "files", "uploads", "storage", "images"]
 categories = ["filesystem", "web-programming"]
