@@ -1,6 +1,6 @@
 [package]
 name = "laravel-fileable"
-version = "1.0.0"
+version = "2.0.0"
 edition = "2024"
 rust-version = "1.99"
 description = "A Laravel Rust package that saves, serves and resizes the files of your models."
